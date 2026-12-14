@@ -13,6 +13,7 @@
 | 📢 查看版本更新公告与校验和 | [Releases](https://github.com/dusollst/kancolle-hana-releases/releases) · [更新日志（CHANGELOG）](./CHANGELOG.md) |
 | 🐛 报告 Bug 或运行异常 | [新建 Bug 反馈](https://github.com/dusollst/kancolle-hana-releases/issues/new?template=bug_report.yml) |
 | 💡 提交功能或体验建议 | [新建功能建议](https://github.com/dusollst/kancolle-hana-releases/issues/new?template=feature_request.yml) |
+| 📝 免 GitHub 反馈通道（国内直连） | [腾讯文档反馈表](https://docs.qq.com/sheet/DY2ZIRnFVR0xQc1pr)（与本仓 Issues 同步维护） |
 
 ---
 

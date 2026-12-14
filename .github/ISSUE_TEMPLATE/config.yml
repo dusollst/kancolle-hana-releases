@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: 腾讯文档反馈表（免 GitHub 通道）
+    url: https://docs.qq.com/sheet/DY2ZIRnFVR0xQc1pr
+    about: 不方便访问或使用 GitHub 的提督，可在腾讯文档查看修复进度并提交 Bug / 建议（与本仓同步维护）
