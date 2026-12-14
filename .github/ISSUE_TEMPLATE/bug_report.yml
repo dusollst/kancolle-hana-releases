@@ -1,0 +1,106 @@
+name: Bug 反馈
+description: 报告 Kancolle-Hana 使用中遇到的报错、卡死、机制异常或界面显示问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量按下方栏目补充信息，方便快速定位问题。
+        > **提醒**：公开 Issue 所有人可见，请勿直接上传包含个人外部账号或隐私信息的文件。
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: KCH 版本号
+      description: 你当前运行的是哪一版 Kancolle-Hana？
+      options:
+        - v1.2
+        - v1.1
+        - v1.0
+        - 其他 / 不确定（请在「问题现象」中补充）
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      description: 请填写系统版本
+      placeholder: 例如：Windows 11 24H2 / Windows 10 22H2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: client_mode
+    attributes:
+      label: 启动与客户端方式
+      description: 你是通过哪种方式进入游戏的？
+      options:
+        - 离线启动台 + POI v12.0.1
+        - 离线启动台 + 浏览器（Chrome / Edge 等）
+        - 仅启本地服务 + 自备客户端
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: slot_and_preset
+    attributes:
+      label: 预设与存档槽类型（可选）
+      description: 若涉及战斗、深海、战果、明石或 QoL 开关，请尽量填写
+      placeholder: 例如：paul-default / custom（已开出击不掉疲劳）；标准槽 / 深海槽 V2
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题现象
+      description: 请简明描述具体遇到了什么问题，以及发生在哪个界面或海域
+      placeholder: 例如：进入某海域点击出击后提示报错，或战斗结算时出现异常……
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 请尽量按顺序写出触发步骤，并注明是必现还是偶发
+      placeholder: |
+        1. 启动方式与所选预设/槽位：
+        2. 进入的界面或海域：
+        3. 执行的操作：
+        4. 实际出现的结果（必现 / 偶发）：
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望表现（可选）
+      description: 正常情况下应该呈现什么效果？
+      placeholder: 例如：应当正常进入出击 / 数值应按规则结算……
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs_and_screenshots
+    attributes:
+      label: 日志与截图（强烈推荐）
+      description: |
+        可直接把截图拖拽或粘贴到输入框中。
+        如有报错，请粘贴启动台输出、POI / 浏览器开发者工具 Console 红字，或 `runtime-data/` 下的对应日志片段。
+      placeholder: 在此直接粘贴截图或报错日志片段……
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，确认暂无重复反馈
+          required: false
+        - label: 我确认已如实填写版本号，且未在内容中夹带个人隐私文件
+          required: true

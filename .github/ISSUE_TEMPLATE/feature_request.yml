@@ -1,0 +1,51 @@
+name: 功能与体验建议
+description: 提交新功能想法、QoL 体验优化或界面改进建议
+title: "[建议]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出改进想法！请尽量说明使用场景与期望效果，便于评估优先级与实现方式。
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块
+      options:
+        - 活动海域与常规海域
+        - 战斗机制与演出特效
+        - 深海系统（捕捞 / 改装 / 作战室）
+        - 战果商店 / 任务 / 远征
+        - 明石工厂与 QoL 体验
+        - 离线启动台与工具脚本
+        - 文档与更新公告
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么痛点或需求
+      description: 你在游玩或使用过程中遇到了什么不便，或希望补充什么体验？
+      placeholder: 例如：在某场景下每次都需要重复操作……
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的交互或方案
+      description: 你希望这个功能具体怎么运作？
+      placeholder: 描述你设想的开关位置、按钮交互或规则效果……
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充说明或参考截图（可选）
+      placeholder: 可直接拖入截图或补充其他参考信息……
+    validations:
+      required: false
